@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Feedback</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2 class="judul">Formulir Umpan Balik</h2>
+    <p class="subjudul">Kritik, Saran, dan Masukan</p>
+
+    <hr />
+    <nav class="navbar">
+      <a href="index.html">Beranda</a>
+      <a href="biodata.html">Biodata</a>
+      <a href="jadwal.html">Jadwal</a>
+      <a href="galeri.html">Galeri</a>
+      <a href="feedback.html" class="active">Feedback</a>
+    </nav>
+
+    <div class="card">
+      <h3 class="judul-box">Formulir Kontak & Saran</h3>
+      <p>
+        Berikan masukan terbaik Anda untuk pengembangan website profil ini.
+        Semua input bersifat wajib kecuali nama.
+      </p>
+
+      <form>
+        <label>Nama Anda (Opsional):</label>
+        <input type="text" placeholder="Tulis nama Anda" />
+
+        <label>Email Anda:</label>
+        <input type="email" placeholder="nama@email.com" />
+
+        <label>Rating Kepuasan Website (Skala 1-10):</label>
+        <input
+          type="number"
+          min="1"
+          max="10"
+          placeholder="Masukkan angka 1 hingga 10"
+        />
+
+        <label>Rekomendasi Website Ini?</label>
+        <div class="form-group">
+          <input type="radio" name="rekomendasi" /> Ya, Sangat
+          <input type="radio" name="rekomendasi" /> Mungkin Saja
+          <input type="radio" name="rekomendasi" /> Tidak
+        </div>
+
+        <label>Topik yang paling menarik:</label>
+        <div class="form-group">
+          <input type="checkbox" /> Biodata <input type="checkbox" /> Jadwal
+          <input type="checkbox" /> Galeri
+        </div>
+
+        <label>Saran Pengembangan di Bidang:</label>
+        <select>
+          <option>-- Pilih Bidang --</option>
+          <option>Desain</option>
+          <option>Konten</option>
+          <option>Fitur</option>
+        </select>
+
+        <label>Pesan/Saran Lengkap:</label>
+        <textarea
+          rows="4"
+          placeholder="Tulis pesan dan saran Anda secara detail di sini..."
+        ></textarea>
+
+        <div class="tombol">
+          <button type="reset" class="btn">Atur Ulang</button>
+          <button type="submit" class="btn primary">Kirim Feedback</button>
+        </div>
+      </form>
+    </div>
+
+    <p style="text-align: center; margin-top: 20px"></p>
+  </body>
+</html>
